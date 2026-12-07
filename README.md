@@ -29,6 +29,8 @@ Other findings:
 
 Full tables and figures are in [`results/milestone_e/`](results/milestone_e/).
 
+The final report is in [`report/MilestoneE_NiyerethPatarroyoRamos.pdf`](report/MilestoneE_NiyerethPatarroyoRamos.pdf).
+
 ## Repository structure
 
 ```
@@ -52,8 +54,10 @@ melanoma-classifier/
 ├── results/
 │   ├── milestone_c/           # metrics, histories and figures from the prototype run
 │   └── milestone_e/           # final metrics, holdout results and figures
-└── docs/
-    └── workflow.md            # pipeline diagram and experiment protocol
+├── docs/
+│   └── workflow.md            # pipeline diagram and experiment protocol
+└── report/
+    └── MilestoneE_NiyerethPatarroyoRamos.pdf  # final project report
 ```
 
 ## Environment setup
