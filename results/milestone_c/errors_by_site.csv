@@ -1,0 +1,8 @@
+site,images,melanoma,missed_melanoma,false_alarms
+head/neck,279,15,0,154
+lower extremity,1530,20,3,390
+oral/genital,17,0,0,12
+palms/soles,49,0,0,21
+torso,2984,38,3,780
+unknown,167,3,0,26
+upper extremity,853,10,2,224

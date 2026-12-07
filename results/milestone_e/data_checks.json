@@ -1,0 +1,21 @@
+{
+  "cache_origin": "local disk (already restored in this session)",
+  "cache_minutes": 0.0,
+  "cache_size_gb": 4.16,
+  "csv_rows": 33126,
+  "patients": 2056,
+  "melanoma": 584,
+  "prevalence_percent": 1.763,
+  "split_function_reproduces_manifest": true,
+  "hash_match_with_milestone_c": "100.0% of 866 images",
+  "fold0_equals_c_validation": true,
+  "hash_duplicate_groups": 433,
+  "official_duplicate_pairs": 425,
+  "duplicate_groups_combined": 433,
+  "images_in_duplicate_groups": 866,
+  "groups_crossing_patients": 0,
+  "groups_crossing_splits": 0,
+  "groups_crossing_folds": 0,
+  "removed_development": 360,
+  "removed_holdout": 73
+}

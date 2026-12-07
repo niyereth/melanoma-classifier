@@ -1,0 +1,284 @@
+{
+  "fast_dev_run": false,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "data_checks": {
+    "cache_origin": "local disk (already restored in this session)",
+    "cache_minutes": 0.0,
+    "cache_size_gb": 4.16,
+    "csv_rows": 33126,
+    "patients": 2056,
+    "melanoma": 584,
+    "prevalence_percent": 1.763,
+    "split_function_reproduces_manifest": true,
+    "hash_match_with_milestone_c": "100.0% of 866 images",
+    "fold0_equals_c_validation": true,
+    "hash_duplicate_groups": 433,
+    "official_duplicate_pairs": 425,
+    "duplicate_groups_combined": 433,
+    "images_in_duplicate_groups": 866,
+    "groups_crossing_patients": 0,
+    "groups_crossing_splits": 0,
+    "groups_crossing_folds": 0,
+    "removed_development": 360,
+    "removed_holdout": 73
+  },
+  "selected_ablation": "square_512",
+  "final_model": "Image-only B3",
+  "final_config": {
+    "name": "square_512",
+    "variant": "square_512",
+    "size": 512,
+    "metadata": false,
+    "augmentation": "standard",
+    "max_epochs": 15,
+    "warmup_epochs": 2,
+    "weight_decay": 0.0001,
+    "dropout": 0.5
+  },
+  "platt": {
+    "coef": 0.81866147441598,
+    "intercept": -3.0708841898573622
+  },
+  "operating_threshold": 0.012082902433380012,
+  "frozen_sha256": "fdc18f4cbecc5cd4b52a6d5f31bb0143022d089a2b48bc62648134066e7e79e9",
+  "oof_operating": {
+    "threshold": 0.012082902433380012,
+    "accuracy": 0.7405194208227993,
+    "sensitivity": 0.9019607843137255,
+    "specificity": 0.7376301321792023,
+    "precision": 0.05795884082318354,
+    "f1": 0.10891870560378848,
+    "tp": 414,
+    "fp": 6729,
+    "tn": 18918,
+    "fn": 45
+  },
+  "oof_entries": {
+    "Image-only B3 (no TTA)": {
+      "roc_auc": 0.8947199420182156,
+      "pr_auc": 0.1668404737317043,
+      "sens_at_spec70": 0.9237472766884531,
+      "brier": 0.07576552947429986,
+      "ci95": {
+        "roc_auc": [
+          0.8796390804858637,
+          0.9076038368956119
+        ],
+        "pr_auc": [
+          0.13889922970346016,
+          0.2005621683019446
+        ],
+        "sens_at_spec70": [
+          0.8950987680543755,
+          0.9471458773784355
+        ]
+      }
+    },
+    "Image-only B3": {
+      "roc_auc": 0.8978770593510536,
+      "pr_auc": 0.17520595979063192,
+      "sens_at_spec70": 0.9237472766884531,
+      "brier": 0.07248784280109197,
+      "ci95": {
+        "roc_auc": [
+          0.883729919380653,
+          0.9106597536195423
+        ],
+        "pr_auc": [
+          0.14575107776456192,
+          0.21002739640584922
+        ],
+        "sens_at_spec70": [
+          0.8940913441955194,
+          0.9461223809339724
+        ]
+      }
+    },
+    "Multimodal B3": {
+      "roc_auc": 0.8961575090258871,
+      "pr_auc": 0.1803792497019033,
+      "sens_at_spec70": 0.9150326797385621,
+      "brier": 0.07114745674617931,
+      "ci95": {
+        "roc_auc": [
+          0.8803969851916862,
+          0.9104487088822729
+        ],
+        "pr_auc": [
+          0.1512053213204804,
+          0.21506441502823942
+        ],
+        "sens_at_spec70": [
+          0.8850094234124803,
+          0.9448197379443329
+        ]
+      }
+    },
+    "Metadata LR": {
+      "roc_auc": 0.6666169298893226,
+      "pr_auc": 0.049028862398716025,
+      "sens_at_spec70": 0.5490196078431373,
+      "brier": 0.22299651403048518,
+      "ci95": {
+        "roc_auc": [
+          0.6333368631135526,
+          0.7003767892032609
+        ],
+        "pr_auc": [
+          0.03909660043336387,
+          0.0632709406804157
+        ],
+        "sens_at_spec70": [
+          0.4935825892857143,
+          0.6074399575562035
+        ]
+      }
+    },
+    "All-benign": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.017582165019535738,
+      "sens_at_spec70": 0.0,
+      "brier": 0.017582165019535738,
+      "ci95": {
+        "roc_auc": [
+          0.5,
+          0.5
+        ],
+        "pr_auc": [
+          0.015481117618829483,
+          0.019522333911192985
+        ],
+        "sens_at_spec70": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "multimodal_minus_image_auc": {
+    "delta": -0.0017195503251664634,
+    "ci95": [
+      -0.007765608412034414,
+      0.0040491402175934
+    ]
+  },
+  "holdout": {
+    "Image-only B3 ensemble (final)": {
+      "roc_auc": 0.9298131172898203,
+      "pr_auc": 0.26879065033855776,
+      "sens_at_spec70": 0.9672131147540983,
+      "brier": 0.015727928938803228,
+      "ci95": {
+        "roc_auc": [
+          0.9088821502870824,
+          0.9469790292281121
+        ],
+        "pr_auc": [
+          0.18565920116914045,
+          0.36704054622527826
+        ],
+        "sens_at_spec70": [
+          0.9307558139534884,
+          0.992193418560606
+        ]
+      },
+      "at_frozen_threshold": {
+        "threshold": 0.012082902433380012,
+        "accuracy": 0.7548201001973585,
+        "sensitivity": 0.9426229508196722,
+        "specificity": 0.7512761020881671,
+        "precision": 0.06674405107370865,
+        "f1": 0.12466124661246612,
+        "tp": 115,
+        "fp": 1608,
+        "tn": 4857,
+        "fn": 7
+      },
+      "brier_uncalibrated": 0.06439781942887379,
+      "ece_calibrated": 0.003889905727287822,
+      "ece_uncalibrated": 0.1232652257045874
+    },
+    "Multimodal B3 ensemble": {
+      "roc_auc": 0.9332521902298632,
+      "pr_auc": 0.2581567539427944,
+      "sens_at_spec70": 0.9754098360655737,
+      "brier": 0.0591630744574228,
+      "ci95": {
+        "roc_auc": [
+          0.912209858412233,
+          0.9502568712216211
+        ],
+        "pr_auc": [
+          0.18834381329097066,
+          0.35383759064142206
+        ],
+        "sens_at_spec70": [
+          0.9247977899293689,
+          1.0
+        ]
+      }
+    },
+    "Single model, Milestone C setup": {
+      "roc_auc": 0.912063697336224,
+      "pr_auc": 0.2158407217334135,
+      "sens_at_spec70": 0.9508196721311475,
+      "brier": 0.06252942070694771,
+      "ci95": {
+        "roc_auc": [
+          0.8862914713840732,
+          0.9326926490178103
+        ],
+        "pr_auc": [
+          0.14462038193294616,
+          0.3027625790335213
+        ],
+        "sens_at_spec70": [
+          0.9042415287628054,
+          0.984624060150376
+        ]
+      }
+    },
+    "Metadata LR": {
+      "roc_auc": 0.7225470059462681,
+      "pr_auc": 0.051966677197881,
+      "sens_at_spec70": 0.6147540983606558,
+      "brier": 0.21751068967498613,
+      "ci95": {
+        "roc_auc": [
+          0.6722313843068489,
+          0.7749085266125766
+        ],
+        "pr_auc": [
+          0.034942461875396506,
+          0.08673638264605257
+        ],
+        "sens_at_spec70": [
+          0.5225191609519968,
+          0.7227112796338047
+        ]
+      }
+    },
+    "All-benign": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.018521329892211932,
+      "sens_at_spec70": 0.0,
+      "brier": 0.018521329892211932,
+      "ci95": {
+        "roc_auc": [
+          0.5,
+          0.5
+        ],
+        "pr_auc": [
+          0.014535899109129077,
+          0.02298589037965263
+        ],
+        "sens_at_spec70": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "total_training_gpu_hours": 8.058399421109094,
+  "session_runtime_hours": 8.363060199883249
+}

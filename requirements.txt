@@ -1,0 +1,9 @@
+# Minimum versions; Google Colab already provides all of these.
+torch>=2.3
+torchvision>=0.18
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.2
+matplotlib>=3.7
+pillow>=10.0
+opencv-python-headless>=4.8

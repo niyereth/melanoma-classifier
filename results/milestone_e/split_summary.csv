@@ -1,0 +1,4 @@
+Split,Images,Patients,Melanoma,Melanoma %
+Train (C),20587,1312,376,1.83
+Validation (C),5879,332,86,1.46
+Holdout (sealed),6660,412,122,1.83

@@ -1,0 +1,267 @@
+{
+  "fast_dev_run": false,
+  "runtime_hours": 2.7076003583934574,
+  "best_cnn": "Image-only B3",
+  "data_checks": {
+    "csv_rows": 33126,
+    "patients": 2056,
+    "melanoma": 584,
+    "prevalence_percent": 1.763,
+    "missing_image_files": 0,
+    "probe_source_size_mode": [
+      [
+        [
+          640,
+          480
+        ],
+        "RGB"
+      ],
+      [
+        [
+          1872,
+          1053
+        ],
+        "RGB"
+      ],
+      [
+        [
+          2592,
+          1936
+        ],
+        "RGB"
+      ],
+      [
+        [
+          3264,
+          2448
+        ],
+        "RGB"
+      ],
+      [
+        [
+          4288,
+          2848
+        ],
+        "RGB"
+      ],
+      [
+        [
+          4416,
+          3312
+        ],
+        "RGB"
+      ],
+      [
+        [
+          5184,
+          3456
+        ],
+        "RGB"
+      ],
+      [
+        [
+          6000,
+          4000
+        ],
+        "RGB"
+      ]
+    ],
+    "images_cached": 33126,
+    "cache_minutes": 9.41,
+    "images_hashed": 33126,
+    "duplicate_groups": 433,
+    "images_in_duplicate_groups": 866,
+    "cross_split_groups": 0,
+    "images_in_cross_split_groups": 0
+  },
+  "split": {
+    "train": 20587,
+    "validation": 5879,
+    "holdout": 6660
+  },
+  "pos_weight": 20.0,
+  "training_stats": {
+    "Image-only B3": {
+      "best_epoch": 15,
+      "best_val_roc_auc": 0.8804662001854684,
+      "epochs_run": 15,
+      "stop_reason": "max_epochs",
+      "train_hours": 1.2617807756529913,
+      "best_path": "/kaggle/working/checkpoints/image_only_b3_best.pt"
+    },
+    "Multimodal B3": {
+      "best_epoch": 13,
+      "best_val_roc_auc": 0.8796141293220767,
+      "epochs_run": 15,
+      "stop_reason": "max_epochs",
+      "train_hours": 1.2612149098184373,
+      "best_path": "/kaggle/working/checkpoints/multimodal_b3_best.pt"
+    }
+  },
+  "evaluation": {
+    "All-benign": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.014628338152747066,
+      "sens_at_spec70": 0.0,
+      "brier": 0.014628338152747066,
+      "ci95": {
+        "roc_auc": [
+          0.5,
+          0.5
+        ],
+        "pr_auc": [
+          0.010898739829185525,
+          0.019151489694606047
+        ],
+        "sens_at_spec70": [
+          0.0,
+          0.0
+        ]
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.9853716618472529,
+        "sensitivity": 0.0,
+        "specificity": 1.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 5793,
+        "fn": 86
+      }
+    },
+    "Metadata LR": {
+      "roc_auc": 0.6402665205400262,
+      "pr_auc": 0.04969294661098045,
+      "sens_at_spec70": 0.5232558139534884,
+      "brier": 0.21983210571975523,
+      "ci95": {
+        "roc_auc": [
+          0.5490909966194002,
+          0.7223373880073893
+        ],
+        "pr_auc": [
+          0.02471966124642602,
+          0.09875370894563316
+        ],
+        "sens_at_spec70": [
+          0.38747159090909095,
+          0.6438508371385083
+        ]
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.6320802857628849,
+        "sensitivity": 0.5581395348837209,
+        "specificity": 0.633177973416192,
+        "precision": 0.02208927749654855,
+        "f1": 0.042496679946879154,
+        "tp": 48,
+        "fp": 2125,
+        "tn": 3668,
+        "fn": 38
+      },
+      "at_operating": {
+        "threshold": 0.2875014983071675,
+        "accuracy": 0.1767307365198163,
+        "sensitivity": 0.9069767441860465,
+        "specificity": 0.1658898670809598,
+        "precision": 0.015885947046843176,
+        "f1": 0.031224979983987187,
+        "tp": 78,
+        "fp": 4832,
+        "tn": 961,
+        "fn": 8
+      }
+    },
+    "Image-only B3": {
+      "roc_auc": 0.8804662001854684,
+      "pr_auc": 0.16663711740219006,
+      "sens_at_spec70": 0.9186046511627907,
+      "brier": 0.06686983167095759,
+      "ci95": {
+        "roc_auc": [
+          0.8355253345815205,
+          0.9200958291161203
+        ],
+        "pr_auc": [
+          0.11243471361854247,
+          0.27077076057959726
+        ],
+        "sens_at_spec70": [
+          0.8390273613193403,
+          0.9746914556962025
+        ]
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.9006633781255315,
+        "sensitivity": 0.6046511627906976,
+        "specificity": 0.9050578284136026,
+        "precision": 0.08637873754152824,
+        "f1": 0.1511627906976744,
+        "tp": 52,
+        "fp": 550,
+        "tn": 5243,
+        "fn": 34
+      },
+      "at_operating": {
+        "threshold": 0.11596072465181351,
+        "accuracy": 0.7252934172478313,
+        "sensitivity": 0.9069767441860465,
+        "specificity": 0.7225962368375626,
+        "precision": 0.04629080118694362,
+        "f1": 0.088085827216262,
+        "tp": 78,
+        "fp": 1607,
+        "tn": 4186,
+        "fn": 8
+      }
+    },
+    "Multimodal B3": {
+      "roc_auc": 0.8796141293220767,
+      "pr_auc": 0.17030482535522687,
+      "sens_at_spec70": 0.8953488372093024,
+      "brier": 0.07670799934943434,
+      "ci95": {
+        "roc_auc": [
+          0.836999858786564,
+          0.9179336848851004
+        ],
+        "pr_auc": [
+          0.11270884752506143,
+          0.25000870434878325
+        ],
+        "sens_at_spec70": [
+          0.8235294117647058,
+          0.9620371835443038
+        ]
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.887906106480694,
+        "sensitivity": 0.627906976744186,
+        "specificity": 0.891765924391507,
+        "precision": 0.07929515418502203,
+        "f1": 0.14080834419817473,
+        "tp": 54,
+        "fp": 627,
+        "tn": 5166,
+        "fn": 32
+      },
+      "at_operating": {
+        "threshold": 0.11047115921974182,
+        "accuracy": 0.6956965470318082,
+        "sensitivity": 0.9069767441860465,
+        "specificity": 0.6925599861902296,
+        "precision": 0.04195804195804196,
+        "f1": 0.0802056555269923,
+        "tp": 78,
+        "fp": 1781,
+        "tn": 4012,
+        "fn": 8
+      }
+    }
+  }
+}

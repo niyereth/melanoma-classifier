@@ -1,0 +1,9 @@
+Block,Parameters,Model
+Backbone,10696232,Image-only B3
+Metadata MLP,0,Image-only B3
+Classifier,1537,Image-only B3
+Total,10697769,Image-only B3
+Backbone,10696232,Multimodal B3
+Metadata MLP,73088,Multimodal B3
+Classifier,1665,Multimodal B3
+Total,10770985,Multimodal B3

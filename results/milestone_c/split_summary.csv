@@ -1,0 +1,4 @@
+Split,Images,Patients,Benign,Melanoma,Melanoma %
+Train,20587,1312,20211,376,1.83
+Validation,5879,332,5793,86,1.46
+Holdout (sealed),6660,412,6538,122,1.83

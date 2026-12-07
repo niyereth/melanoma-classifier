@@ -1,0 +1,5 @@
+Configuration,Change,Best epoch,Epochs run,ROC-AUC (95% CI),roc_auc,Change vs C setup (95% CI),PR-AUC,Sens. at spec. 0.70,ROC-AUC with TTA,Hours,Images/s,Peak VRAM (GB)
+base_384,Milestone C setup (square 384 px),12,15,0.894 (0.858-0.927),0.89406510765427,+0.000 (+0.000 to +0.000),0.162,0.918,0.8953,0.52,161.0,4.33
+pad_384,Aspect-preserving 384 px,15,15,0.895 (0.858-0.929),0.8947893272895848,+0.001 (-0.016 to +0.020),0.139,0.894,0.896,0.52,161.0,4.33
+square_512,Square 512 px,14,15,0.900 (0.867-0.929),0.8998155969918616,+0.006 (-0.010 to +0.023),0.172,0.929,0.9038,0.67,130.0,7.47
+regularized_384,"Stronger augmentation, weight decay 1e-3, 10 epochs",9,10,0.886 (0.851-0.918),0.8856989801174411,-0.008 (-0.023 to +0.004),0.152,0.894,0.8841,0.34,158.0,4.33

@@ -1,0 +1,16 @@
+# Data and model artifacts (the dataset is CC BY-NC and is not redistributed)
+data/
+raw/
+outputs/
+checkpoints/
+*.pt
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
